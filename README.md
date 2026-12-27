@@ -99,5 +99,5 @@ Data: [gap-20260405.json](https://github.com/ppcvote/prompt-defense-audit/blob/m
 </p>
 
 <p align="center">
-  <a href="https://ultralab.tw/en">Website</a> · <a href="https://ultralab.tw/en/blog">Blog</a> · <a href="https://discord.gg/ewS4rWXvWk">Discord</a>
+  <a href="https://ultralab.tw/en">Website</a> · <a href="https://ultralab.tw/en/blog">Blog</a> · <a href="https://discord.gg/VRH8Jk7KzU">Discord</a>
 </p>
